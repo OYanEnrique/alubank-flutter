@@ -1,0 +1,87 @@
+# 💰 Alubank
+
+Um aplicativo de banco moderno desenvolvido com Flutter, criado durante o curso **"Flutter: estilizando e reproduzindo layouts"** da Alura, realizado no **Bootcamp de Desenvolvimento Mobile do Santander**.
+
+## 📱 Sobre o Projeto
+
+O Alubank é um aplicativo bancário que simula uma interface de banco digital, focando em boas práticas de estilização e reprodução de layouts no Flutter. O projeto demonstra o uso de componentes reutilizáveis, organização de código e criação de interfaces modernas e responsivas.
+
+## 🎯 Objetivos do Curso
+
+- Aprender a estilizar aplicações Flutter
+- Reproduzir layouts profissionais
+- Organizar componentes de forma modular
+- Implementar boas práticas de desenvolvimento mobile
+
+## 🚀 Tecnologias Utilizadas
+
+- **Flutter** - Framework para desenvolvimento multiplataforma
+- **Dart** - Linguagem de programação
+- **Material Design** - Design system da Google
+
+## 📂 Estrutura do Projeto
+
+```
+lib/
+├── main.dart              # Ponto de entrada da aplicação
+├── screens/               # Telas do aplicativo
+│   └── home.dart         # Tela principal
+└── components/           # Componentes reutilizáveis
+    └── sections/         # Seções da interface
+        └── header.dart   # Cabeçalho com saldo
+```
+
+## 🛠️ Como Executar o Projeto
+
+### Pré-requisitos
+
+- [Flutter](https://flutter.dev/docs/get-started/install) instalado (SDK 3.10.4 ou superior)
+- Editor de código (VS Code, Android Studio, etc.)
+- Emulador ou dispositivo físico configurado
+
+### Instalação
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/OYanEnrique/alubank-flutter.git
+cd alubank-flutter
+```
+
+2. Instale as dependências:
+```bash
+flutter pub get
+```
+
+3. Execute o aplicativo:
+```bash
+flutter run
+```
+
+## 📚 Funcionalidades
+
+- ✅ Visualização de saldo disponível
+- ✅ Interface intuitiva e moderna
+- ✅ Design responsivo
+- ✅ Componentes modulares e reutilizáveis
+
+## 🎓 Aprendizados
+
+Durante o desenvolvimento deste projeto, foram explorados conceitos importantes como:
+
+- Estruturação de projetos Flutter
+- Componentização e reutilização de código
+- Estilização de interfaces com Widgets do Flutter
+- Organização de layouts com Row, Column e Container
+- Boas práticas de desenvolvimento mobile
+
+## 👨‍💻 Desenvolvimento
+
+Este projeto foi desenvolvido como parte do **Bootcamp de Desenvolvimento Mobile do Santander** em parceria com a **Alura**, focando no aprendizado prático de Flutter e desenvolvimento de aplicações mobile.
+
+## 📄 Licença
+
+Este projeto foi desenvolvido para fins educacionais.
+
+---
+
+Desenvolvido durante o Bootcamp Santander Mobile Developer 🚀
