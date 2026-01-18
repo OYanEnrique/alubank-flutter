@@ -60,6 +60,9 @@ flutter run
 ## 📚 Funcionalidades
 
 - ✅ Visualização de saldo disponível
+- ✅ Header com gradiente roxo personalizado
+- ✅ Formatação de texto com tamanhos diferenciados (símbolo e valor)
+- ✅ Ícone de perfil do usuário
 - ✅ Interface intuitiva e moderna
 - ✅ Design responsivo
 - ✅ Componentes modulares e reutilizáveis
@@ -71,7 +74,12 @@ Durante o desenvolvimento deste projeto, foram explorados conceitos importantes 
 - Estruturação de projetos Flutter
 - Componentização e reutilização de código
 - Estilização de interfaces com Widgets do Flutter
+- Uso de gradientes com LinearGradient e BoxDecoration
+- Formatação avançada de texto com Text.rich e TextSpan
 - Organização de layouts com Row, Column e Container
+- Aplicação de padding e espaçamento responsivo
+- Uso de mainAxisAlignment e crossAxisAlignment para alinhamento
+- BorderRadius para criar bordas arredondadas
 - Boas práticas de desenvolvimento mobile
 
 ## 👨‍💻 Desenvolvimento
