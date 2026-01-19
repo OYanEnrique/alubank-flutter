@@ -26,9 +26,13 @@ lib/
 ├── main.dart              # Ponto de entrada da aplicação
 ├── screens/               # Telas do aplicativo
 │   └── home.dart         # Tela principal
-└── components/           # Componentes reutilizáveis
-    └── sections/         # Seções da interface
-        └── header.dart   # Cabeçalho com saldo
+├── components/           # Componentes reutilizáveis
+│   ├── box_card.dart     # Card reutilizável com sombra
+│   └── sections/         # Seções da interface
+│       └── header.dart   # Cabeçalho com saldo
+└── themes/               # Temas e cores do aplicativo
+    ├── my_theme.dart     # Tema principal da aplicação
+    └── theme_colors.dart # Paleta de cores e gradientes
 ```
 
 ## 🛠️ Como Executar o Projeto
@@ -66,6 +70,9 @@ flutter run
 - ✅ Interface intuitiva e moderna
 - ✅ Design responsivo
 - ✅ Componentes modulares e reutilizáveis
+- ✅ Sistema de temas centralizado
+- ✅ Card component com elevação e bordas arredondadas
+- ✅ Paleta de cores customizada
 
 ## 🎓 Aprendizados
 
@@ -77,6 +84,10 @@ Durante o desenvolvimento deste projeto, foram explorados conceitos importantes 
 - Uso de gradientes com LinearGradient e BoxDecoration
 - Formatação avançada de texto com Text.rich e TextSpan
 - Organização de layouts com Row, Column e Container
+- Criação de temas customizados com ThemeData
+- Separação de responsabilidades com classes de tema
+- Reutilização de estilos através do Theme.of(context)
+- Aplicação de sombras com kElevationToShadow
 - Aplicação de padding e espaçamento responsivo
 - Uso de mainAxisAlignment e crossAxisAlignment para alinhamento
 - BorderRadius para criar bordas arredondadas
