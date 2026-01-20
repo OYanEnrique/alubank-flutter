@@ -23,16 +23,19 @@ O Alubank é um aplicativo bancário que simula uma interface de banco digital, 
 
 ```
 lib/
-├── main.dart              # Ponto de entrada da aplicação
-├── screens/               # Telas do aplicativo
-│   └── home.dart         # Tela principal
-├── components/           # Componentes reutilizáveis
-│   ├── box_card.dart     # Card reutilizável com sombra
-│   └── sections/         # Seções da interface
-│       └── header.dart   # Cabeçalho com saldo
-└── themes/               # Temas e cores do aplicativo
-    ├── my_theme.dart     # Tema principal da aplicação
-    └── theme_colors.dart # Paleta de cores e gradientes
+├── main.dart                    # Ponto de entrada da aplicação
+├── screens/                     # Telas do aplicativo
+│   └── home.dart               # Tela principal
+├── components/                 # Componentes reutilizáveis
+│   ├── box_card.dart           # Card reutilizável com sombra
+│   ├── color_dot.dart          # Indicador visual de cor circular
+│   ├── content_division.dart   # Divisor de conteúdo horizontal
+│   └── sections/               # Seções da interface
+│       ├── header.dart         # Cabeçalho com saldo
+│       └── recent_activity.dart # Seção de atividades recentes
+└── themes/                     # Temas e cores do aplicativo
+    ├── my_theme.dart           # Tema principal da aplicação
+    └── theme_colors.dart       # Paleta de cores e gradientes
 ```
 
 ## 🛠️ Como Executar o Projeto
@@ -73,6 +76,11 @@ flutter run
 - ✅ Sistema de temas centralizado
 - ✅ Card component com elevação e bordas arredondadas
 - ✅ Paleta de cores customizada
+- ✅ Seção de atividades recentes com entradas e saídas
+- ✅ Indicadores visuais de cores (ColorDot)
+- ✅ Barra de progresso para limite de gastos
+- ✅ Divisores de conteúdo personalizados
+- ✅ Dicas financeiras interativas
 
 ## 🎓 Aprendizados
 
@@ -91,6 +99,10 @@ Durante o desenvolvimento deste projeto, foram explorados conceitos importantes 
 - Aplicação de padding e espaçamento responsivo
 - Uso de mainAxisAlignment e crossAxisAlignment para alinhamento
 - BorderRadius para criar bordas arredondadas
+- Widgets de indicadores visuais personalizados (ColorDot)
+- LinearProgressIndicator para barras de progresso
+- Divisores de conteúdo personalizados
+- Organização de código com widgets privados
 - Boas práticas de desenvolvimento mobile
 
 ## 👨‍💻 Desenvolvimento
