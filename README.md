@@ -32,7 +32,9 @@ lib/
 │   ├── content_division.dart   # Divisor de conteúdo horizontal
 │   └── sections/               # Seções da interface
 │       ├── header.dart         # Cabeçalho com saldo
-│       └── recent_activity.dart # Seção de atividades recentes
+│       ├── recent_activity.dart # Seção de atividades recentes
+│       ├── account_actions.dart # Seção de ações da conta
+│       └── account_points.dart  # Seção de pontos da conta
 └── themes/                     # Temas e cores do aplicativo
     ├── my_theme.dart           # Tema principal da aplicação
     └── theme_colors.dart       # Paleta de cores e gradientes
@@ -81,6 +83,9 @@ flutter run
 - ✅ Barra de progresso para limite de gastos
 - ✅ Divisores de conteúdo personalizados
 - ✅ Dicas financeiras interativas
+- ✅ Ações da conta (Depositar, Transferir, Ler)
+- ✅ Sistema de pontos da conta
+- ✅ Objetivos de pontos (entrega grátis e streaming)
 
 ## 🎓 Aprendizados
 
